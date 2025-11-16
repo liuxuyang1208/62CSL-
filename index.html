@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="六二超级联赛官方网站 - 北京市房山区良乡小学后十三里校区六二班2025年度足球联赛">
+    <meta name="keywords" content="六二超级联赛,良乡小学,后十三里校区,足球联赛,2025联赛">
+    <title>六二超级联赛2025 - 官方网站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #4a90e2 100%);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+
+        /* 导航栏 */
+        .navbar {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 15px 0;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 20px;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .nav-item {
+            font-size: 1.1em;
+            color: #1e3c72;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .nav-item:hover {
+            background: #1e3c72;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* 头部样式 */
+        .header {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.95) 100%);
+            padding: 60px 0;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57);
+        }
+
+        .logo-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #d40000 0%, #ff0000 30%, #ff6b6b 70%, #d40000 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid #ffcc00;
+            box-shadow: 0 8px 25px rgba(212, 0, 0, 0.4);
+            position: relative;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .logo-text {
+            font-size: 36px;
+            font-weight: bold;
+            color: white;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.6);
+        }
+
+        .logo-star {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            color: #ffcc00;
+            font-size: 18px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .header h1 {
+            font-size: 4em;
+            color: #1e3c72;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: #666;
+            font-weight: 300;
+            margin-bottom: 10px;
+        }
+
+        .year-badge {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 1.1em;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        /* 内容区域样式 */
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 50px;
+            margin-bottom: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .section-title {
+            color: #1e3c72;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+            font-weight: 700;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #1e3c72, #2a5298, #4a90e2);
+            border-radius: 2px;
+        }
+
+        .intro-text {
+            font-size: 1.2em;
+            color: #555;
+            text-align: justify;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .highlight {
+            color: #1e3c72;
+            font-weight: bold;
+            background: linear-gradient(transparent 60%, #ffeb3b 40%);
+            padding: 0 2px;
+        }
+
+        /* 特色卡片 */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            border-left: 5px solid #1e3c72;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .feature-title {
+            color: #1e3c72;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .feature-description {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* 时间线 */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, #1e3c72, #2a5298, #4a90e2);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            position: relative;
+            width: 45%;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 55%;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 20px;
+            height: 20px;
+            background: #1e3c72;
+            border-radius: 50%;
+            transform: translateY(-50%);
+        }
+
+        .timeline-item:nth-child(odd)::before {
+            right: -50px;
+        }
+
+        .timeline-item:nth-child(even)::before {
+            left: -50px;
+        }
+
+        .timeline-date {
+            color: #1e3c72;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        /* 学校信息样式 */
+        .school-info {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 40px;
+            margin: 40px 0;
+            border-left: 5px solid #1e3c72;
+            position: relative;
+        }
+
+        .school-title {
+            color: #1e3c72;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .school-title::before {
+            content: '🏫';
+            font-size: 1.5em;
+        }
+
+        /* 联系方式样式 */
+        .contact-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #4a90e2 100%);
+            color: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .contact-title {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .qq-contact {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            position: relative;
+        }
+
+        .qq-number {
+            font-size: 3.5em;
+            font-weight: bold;
+            color: #ffcc00;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+            margin: 20px 0;
+            letter-spacing: 2px;
+        }
+
+        .contact-note {
+            font-size: 1em;
+            opacity: 0.9;
+            margin-top: 15px;
+        }
+
+        /* 页脚样式 */
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 40px 0;
+            opacity: 0.9;
+            margin-top: 50px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 20px 0;
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-link:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .header h1 {
+                font-size: 2.5em;
+            }
+            
+            .logo {
+                width: 80px;
+                height: 80px;
+            }
+            
+            .logo-text {
+                font-size: 24px;
+            }
+            
+            .section-title {
+                font-size: 2em;
+            }
+            
+            .qq-number {
+                font-size: 2.5em;
+            }
+            
+            .content-section {
+                padding: 30px 20px;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .timeline::before {
+                left: 20px;
+            }
+            
+            .timeline-item {
+                width: calc(100% - 60px);
+                left: 40px !important;
+            }
+            
+            .timeline-item::before {
+                left: -40px !important;
+                right: auto !important;
+            }
+            
+            .nav-container {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 导航栏 -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-item" onclick="scrollToSection('about')">联赛介绍</div>
+                <div class="nav-item" onclick="scrollToSection('features')">联赛特色</div>
+                <div class="nav-item" onclick="scrollToSection('timeline')">赛事安排</div>
+                <div class="nav-item" onclick="scrollToSection('school')">学校信息</div>
+                <div class="nav-item" onclick="scrollToSection('contact')">联系我们</div>
+            </div>
+        </nav>
+
+        <!-- 头部 -->
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo-container">
+                    <div class="logo">
+                        <div class="logo-text">六二</div>
+                        <div class="logo-star">★</div>
+                    </div>
+                </div>
+                <h1>六二超级联赛</h1>
+                <p class="subtitle">北京市房山区良乡小学后十三里校区六二班足球联赛</p>
+                <div class="year-badge">2025赛季 · 开赛阶段</div>
+            </div>
+        </header>
+
+        <!-- 联赛介绍 -->
+        <section id="about" class="content-section">
+            <h2 class="section-title">联赛介绍</h2>
+            
+            <div class="intro-text">
+                <p>欢迎来到<span class="highlight">六二超级联赛2025赛季</span>！这是我们班级自发组织的年度足球盛事，旨在为同学们提供一个展现体育才华、培养团队精神的专业平台。</p>
+                
+                <p>作为良乡小学后十三里校区六二班的传统赛事，联赛已经成功举办多届，深受师生们的喜爱和关注。2025赛季将延续<span class="highlight">"友谊第一，比赛第二"</span>的优良传统，同时引入更加完善的竞赛体系。</p>
+            </div>
+
+            <div class="intro-text">
+                <h3 style="color: #1e3c72; margin-bottom: 15px;">🎯 联赛宗旨</h3>
+                <p>通过足球运动促进同学们的身心健康发展，培养团队协作精神，增强班级凝聚力，让每一位参与者都能在比赛中收获成长与快乐。</p>
+            </div>
+
+            <div class="intro-text">
+                <h3 style="color: #1e3c72; margin-bottom: 15px;">🌟 赛事规模</h3>
+                <p>2025赛季预计将有<span class="highlight">3支精英球队</span>参与角逐，每支球队都经过严格选拔，代表了班级足球的最高水平。整个赛季将包含<span class="highlight">多轮精彩对决</span>，最终决出赛季冠军。</p>
+            </div>
+        </section>
+
+        <!-- 联赛特色 -->
+        <section id="features" class="content-section">
+            <h2 class="section-title">联赛特色</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚽</div>
+                    <h3 class="feature-title">专业竞赛体系</h3>
+                    <p class="feature-description">采用国际标准的足球竞赛规则，配备专业的裁判团队，确保比赛公平公正。完善的积分制度和排名系统，让每一场比赛都充满悬念。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3 class="feature-title">丰富奖项设置</h3>
+                    <p class="feature-description">设立冠军奖杯、最佳球员、金靴奖等多个奖项，激励同学们追求卓越。每个赛季都会举行隆重的颁奖典礼，表彰优秀选手。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">团队文化建设</h3>
+                    <p class="feature-description">每支球队都有独特的队名、队徽和口号，培养团队认同感。定期组织团队建设活动，增强队员之间的默契与友谊。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">数据统计分析</h3>
+                    <p class="feature-description">建立完整的球员数据库，记录每位选手的技术统计。通过数据分析帮助球员发现不足，制定个性化的训练计划。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎬</div>
+                    <h3 class="feature-title">赛事媒体宣传</h3>
+                    <p class="feature-description">设立赛事报道小组，记录每一场精彩比赛。通过班级公告栏、社交媒体等多渠道宣传，扩大联赛影响力。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3 class="feature-title">安全医疗保障</h3>
+                    <p class="feature-description">配备专业的医疗急救箱，制定完善的安全预案。所有参赛选手必须购买意外伤害保险，确保赛事安全进行。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 赛事安排 -->
+        <section id="timeline" class="content-section">
+            <h2 class="section-title">2025赛季安排</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2025年10月</div>
+                    <h3>赛季准备阶段</h3>
+                    <p>球队组建、队员选拔、规则制定、场地准备等前期工作全面展开。</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2025年11月</div>
+                    <h3>开赛阶段</h3>
+                    <p>联赛正式开赛，各队进行首轮对决，展现训练成果，争夺赛季开门红。</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2025年12月</div>
+                    <h3>常规赛阶段</h3>
+                    <p>双循环赛制全面展开，每支球队进行多轮对决，积分决定季后赛资格。</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2026年1月</div>
+                    <h3>季后赛争夺</h3>
+                    <p>排名前两位的球队进入决赛，争夺赛季总冠军荣誉。</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2026年2月</div>
+                    <h3>颁奖典礼</h3>
+                    <p>隆重举行赛季颁奖典礼，表彰优秀球队和球员，总结赛季成果。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 学校信息 -->
+        <section id="school" class="content-section">
+            <h2 class="section-title">学校信息</h2>
+            
+            <div class="school-info">
+                <h3 class="school-title">良乡小学后十三里校区</h3>
+                <div class="intro-text">
+                    <p>良乡小学后十三里校区位于北京市房山区后十三里，是一所历史悠久、教学质量优秀的公办小学。学校秉承<span class="highlight">"全面发展，个性成长"</span>的办学理念，注重学生综合素质的培养。</p>
+                    
+                    <p>学校占地面积广阔，拥有标准化的运动场地和完善的体育设施，为学生们提供了良好的体育锻炼环境。体育教育一直是学校的特色项目，多次在区级体育比赛中取得优异成绩。</p>
+                    
+                    <p>六二班作为学校的优秀班级，不仅在学业上表现突出，在体育活动中也展现出卓越的团队精神和竞技水平。班级氛围和谐融洽，师生关系亲密，是学校精神文明建设的典范。</p>
+                </div>
+                
+                <div class="intro-text">
+                    <h4 style="color: #1e3c72; margin: 20px 0 10px 0;">🏫 学校特色：</h4>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li>现代化的教学设施和运动场地</li>
+                        <li>经验丰富的体育教师团队</li>
+                        <li>丰富多彩的课外体育活动</li>
+                        <li>注重学生个性发展和特长培养</li>
+                        <li>和谐的校园文化氛围</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section id="contact" class="contact-section">
+            <h2 class="contact-title">联系我们</h2>
+            <p style="font-size: 1.2em; margin-bottom: 30px;">如有任何关于联赛的疑问、建议或合作意向，欢迎通过以下方式与我们取得联系</p>
+            
+            <div class="qq-contact">
+                <p style="font-size: 1.3em; margin-bottom: 15px;">📱 官方QQ联系方式</p>
+                <div class="qq-number">3602829138</div>
+                <p style="font-size: 1.1em; margin: 15px 0;">添加时请备注"六二超级联赛咨询"</p>
+                <p style="opacity: 0.9;">我们将在24小时内回复您的消息</p>
+            </div>
+            
+            <div class="contact-note">
+                <p>💡 温馨提示：请在工作日9:00-17:00联系，非工作时间可能回复较慢</p>
+                <p>📧 也可通过邮箱联系：m18201314096@163.com</p>
+            </div>
+        </section>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p style="font-size: 1.1em; margin-bottom: 10px;">© 2025 六二超级联赛 - 良乡小学后十三里校区六二班</p>
+            <p style="font-size: 1.2em; font-weight: bold; margin-bottom: 20px;">友谊 · 拼搏 · 成长 · 卓越</p>
+            
+            <div class="footer-links">
+                <a href="#" class="footer-link">隐私政策</a>
+                <a href="#" class="footer-link">使用条款</a>
+                <a href="#" class="footer-link">关于我们</a>
+            </div>
+            
+            <p style="margin-top: 20px; opacity: 0.8;">本网站由六二班信息技术小组维护</p>
+        </footer>
+    </div>
+
+    <script>
+        // 平滑滚动函数
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // 页面加载动画
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('.content-section, .contact-section');
+            const header = document.querySelector('.header');
+            
+            // 头部动画
+            header.style.opacity = '0';
+            header.style.transform = 'translateY(-30px)';
+            header.style.transition = 'all 0.8s ease';
+            
+            setTimeout(() => {
+                header.style.opacity = '1';
+                header.style.transform = 'translateY(0)';
+            }, 200);
+
+            // 内容区域动画
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                        entry.target.style.transition = 'all 0.8s ease';
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '-50px'
+            });
+
+            sections.forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(50px)';
+                observer.observe(section);
+            });
+
+            // 导航栏高亮
+            const navItems = document.querySelectorAll('.nav-item');
+            const sectionsWithNav = ['about', 'features', 'timeline', 'school', 'contact'];
+            
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sectionsWithNav.forEach(section => {
+                    const element = document.getElementById(section);
+                    if (element) {
+                        const sectionTop = element.offsetTop - 100;
+                        if (window.scrollY >= sectionTop) {
+                            current = section;
+                        }
+                    }
+                });
+
+                navItems.forEach(item => {
+                    item.style.background = '';
+                    item.style.color = '#1e3c72';
+                    if (item.getAttribute('onclick').includes(current)) {
+                        item.style.background = '#1e3c72';
+                        item.style.color = 'white';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
